@@ -22,8 +22,8 @@ async function readBody(req, res) {
 function info(req, res) {
   utils.sendJson(res, 200, {
     data: {
-      fullName: 'Your Full Name',
-      group: 'Your Group',
+      fullName: 'Kalybek',
+      group: 'SE-2533',
       variant: 0,
       resource: 'tasks',
       endpoints: [

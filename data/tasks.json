@@ -1,0 +1,72 @@
+[
+  {
+    "id": "11a1b1c1-0001-4001-8001-aa0000000001",
+    "title": "Go to the gym",
+    "description": "Chest and back workout",
+    "status": "todo",
+    "dueDate": "2027-01-03",
+    "createdAt": "2026-12-15T08:00:00.000Z",
+    "updatedAt": "2026-12-15T08:00:00.000Z"
+  },
+  {
+    "id": "22a2b2c2-0002-4002-8002-aa0000000002",
+    "title": "Study English",
+    "description": "Learn 20 new words and practice speaking",
+    "status": "in-progress",
+    "dueDate": "2027-01-07",
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-16T10:00:00.000Z"
+  },
+  {
+    "id": "33a3b3c3-0003-4003-8003-aa0000000003",
+    "title": "Play asyk with friends",
+    "description": "Traditional Kazakh game on the weekend",
+    "status": "todo",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-16T12:00:00.000Z",
+    "updatedAt": "2026-12-16T12:00:00.000Z"
+  },
+  {
+    "id": "44a4b4c4-0004-4004-8004-aa0000000004",
+    "title": "Do other work",
+    "description": "Finish small tasks from the to-do list",
+    "status": "in-progress",
+    "dueDate": "2027-01-12",
+    "createdAt": "2026-12-17T13:30:00.000Z",
+    "updatedAt": "2026-12-17T13:30:00.000Z"
+  },
+  {
+    "id": "55a5b5c5-0005-4005-8005-aa0000000005",
+    "title": "Work at the computer club",
+    "description": "Evening shift, check computers and clients",
+    "status": "done",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-17T15:00:00.000Z",
+    "updatedAt": "2026-12-18T23:00:00.000Z"
+  },
+  {
+    "id": "66a6b6c6-0006-4006-8006-aa0000000006",
+    "title": "Boxing training",
+    "description": "Sparring and bag work",
+    "status": "todo",
+    "dueDate": "2027-01-15",
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "updatedAt": "2026-12-18T17:45:00.000Z"
+  },
+  {
+    "id": "2818a948-04ac-4cfe-a172-726b6e7f1ab0",
+    "title": "Test",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-19T19:53:37.631Z",
+    "updatedAt": "2026-12-19T19:53:37.631Z"
+  },
+  {
+    "id": "cfca2108-d855-4266-8750-2bf1e471aa20",
+    "title": "Test",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-19T19:54:54.695Z",
+    "updatedAt": "2026-12-19T19:54:54.695Z"
+  }
+]
