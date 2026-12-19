@@ -22,7 +22,7 @@ async function readBody(req, res) {
 function info(req, res) {
   utils.sendJson(res, 200, {
     data: {
-      fullName: 'Kalybek',
+      fullName: 'Kalybek Zhumbekov',
       group: 'SE-2533',
       variant: 0,
       resource: 'tasks',
