@@ -10,8 +10,8 @@
   },
   {
     "id": "22a2b2c2-0002-4002-8002-aa0000000002",
-    "title": "New title",
-    "description": "New text",
+    "title": "Study for Web Technologies exam",
+    "description": "Review Node.js http and fs modules",
     "status": "in-progress",
     "dueDate": "2027-02-01",
     "createdAt": "2026-12-15T09:00:00.000Z",
@@ -43,21 +43,5 @@
     "dueDate": "2027-01-15",
     "createdAt": "2026-12-18T17:45:00.000Z",
     "updatedAt": "2026-12-18T17:45:00.000Z"
-  },
-  {
-    "id": "2818a948-04ac-4cfe-a172-726b6e7f1ab0",
-    "title": "Test",
-    "status": "todo",
-    "dueDate": "2027-01-25",
-    "createdAt": "2026-12-19T19:53:37.631Z",
-    "updatedAt": "2026-12-19T19:53:37.631Z"
-  },
-  {
-    "id": "cfca2108-d855-4266-8750-2bf1e471aa20",
-    "title": "Test",
-    "status": "todo",
-    "dueDate": "2027-01-25",
-    "createdAt": "2026-12-19T19:54:54.695Z",
-    "updatedAt": "2026-12-19T19:54:54.695Z"
   }
 ]
